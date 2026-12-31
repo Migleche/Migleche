@@ -5,27 +5,18 @@
 
 
 
-🌱 Je suis actuellement en reconversion professionnelle et j'apprends Git ainsi que la gestion de versions avec GitHub.
+-  🌱  Je suis actuellement en reconversion professionnelle et j'apprends Git ainsi que la gestion de versions avec GitHub.
 
+-  💻  Je m'intéresse particulièrement au DevOps et au Cloud Computing.
 
+-  📚  Ma feuille de route comprend plusieurs projets pratiques autour de Git & GitHub, CI/CD avec AWS, Kubernetes sur AWS, Terraform sur AWS et la sécurité AWS.
 
-💻 Je m'intéresse particulièrement au DevOps et au Cloud Computing.
+-  🎯  Mon objectif est d'évoluer professionnellement vers les métiers du DevOps et du Cloud.
 
+-  💼  Mon parcours professionnel comprend une expérience dans la logistique, notamment la préparation de commandes, ainsi que dans l'aide à la personne.
 
+-  📫  Comment me contacter: "belingomigleche@yahoo.fr"
 
-📚 Ma feuille de route comprend plusieurs projets pratiques autour de Git & GitHub, CI/CD avec AWS, Kubernetes sur AWS, Terraform sur AWS et la sécurité AWS.
-
-
-
-🎯 Mon objectif est d'évoluer professionnellement vers les métiers du DevOps et du Cloud.
-
-
-
-💼 Mon parcours professionnel comprend une expérience dans la logistique, notamment la préparation de commandes, ainsi que dans l'aide à la personne.
-
-
-
-📫 Comment me contacter: "belingomigleche@yahoo.fr"
 
 
 ## Projets
