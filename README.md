@@ -26,3 +26,5 @@
 
 
 "git-learning-log" (https://github.com/Migleche/git-learning-log) - Mon premier projet Git consacré au suivi de mon apprentissage et à la découverte de Git et GitHub.
+
+Mon projet "Git & GitHub" terminé https://nextwork.ai/serene_brown_optimistic_avocado/docs/8bf3bcb5-a70d-418a-9c76-251365f69028?s=fwuzlw4k
